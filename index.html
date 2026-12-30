@@ -1,0 +1,517 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Jawker-san Games｜MARKET OLYMPUS 公式サイト・攻略ガイド</title>
+<meta name="description" content="スマホ・PCのブラウザで無料プレイできる1年間の株式投資シミュレーションゲーム『MARKET OLYMPUS』の公式サイト。遊び方・テクニカル指標の解説・攻略ガイド・プライバシーポリシーを掲載しています。">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5353363000797188"
+     crossorigin="anonymous"></script>
+<style>
+  :root {
+    --bg-deep: #060911;
+    --bg-panel: #0d1322;
+    --bg-card: #131c31;
+    --bg-elev: #1a2642;
+    --border: rgba(148, 163, 184, 0.18);
+    --text-main: #f1f5f9;
+    --text-sub: #cbd5e1;
+    --text-muted: #94a3b8;
+    --up: #10b981;
+    --down: #ef4444;
+    --cyan: #38bdf8;
+    --purple: #c084fc;
+    --gold: #fbbf24;
+    --zeus: #fde047;
+  }
+
+  * {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    background: linear-gradient(180deg, #080d1a 0%, #050810 100%);
+    color: var(--text-main);
+    font-family: -apple-system, BlinkMacSystemFont, "Hiragino Sans", "Noto Sans JP", "Segoe UI", sans-serif;
+    line-height: 1.75;
+    min-height: 100vh;
+  }
+
+  a {
+    color: var(--cyan);
+    text-decoration: none;
+  }
+  a:hover {
+    text-decoration: underline;
+  }
+
+  /* ヘッダー */
+  .site-header {
+    position: sticky;
+    top: 0;
+    z-index: 50;
+    background: rgba(6, 9, 17, 0.92);
+    backdrop-filter: blur(10px);
+    border-bottom: 1px solid var(--border);
+  }
+  .header-inner {
+    max-width: 960px;
+    margin: 0 auto;
+    padding: 12px 16px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    flex-wrap: wrap;
+  }
+  .site-logo {
+    font-size: 16px;
+    font-weight: 900;
+    letter-spacing: 0.04em;
+    background: linear-gradient(90deg, var(--cyan), var(--zeus), var(--purple));
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+  }
+  .nav-links {
+    display: flex;
+    gap: 14px;
+    flex-wrap: wrap;
+    font-size: 13px;
+    font-weight: 700;
+  }
+  .nav-links a {
+    color: var(--text-sub);
+  }
+  .nav-links a:hover {
+    color: var(--cyan);
+    text-decoration: none;
+  }
+
+  /* メインコンテナ */
+  .container {
+    max-width: 960px;
+    margin: 0 auto;
+    padding: 24px 16px 64px;
+  }
+
+  /* ヒーローセクション */
+  .hero {
+    background: radial-gradient(circle at 50% 0%, rgba(56, 189, 248, 0.16), rgba(13, 19, 34, 0.95) 70%);
+    border: 1px solid rgba(56, 189, 248, 0.28);
+    border-radius: 18px;
+    padding: 36px 22px;
+    text-align: center;
+    margin-bottom: 32px;
+    box-shadow: 0 16px 40px rgba(0, 0, 0, 0.45);
+  }
+  .hero-badge {
+    display: inline-block;
+    font-size: 12px;
+    font-weight: 800;
+    color: var(--zeus);
+    background: rgba(251, 191, 36, 0.14);
+    border: 1px solid rgba(251, 191, 36, 0.4);
+    padding: 4px 12px;
+    border-radius: 999px;
+    margin-bottom: 14px;
+  }
+  .hero h1 {
+    font-size: clamp(24px, 5vw, 36px);
+    font-weight: 900;
+    line-height: 1.3;
+    margin-bottom: 12px;
+    letter-spacing: 0.02em;
+  }
+  .hero p {
+    max-width: 660px;
+    margin: 0 auto 24px;
+    font-size: 14.5px;
+    color: var(--text-sub);
+  }
+  .cta-wrap {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+    flex-wrap: wrap;
+  }
+  .btn-play {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    padding: 14px 28px;
+    border-radius: 12px;
+    font-size: 15px;
+    font-weight: 900;
+    color: #040812;
+    background: linear-gradient(135deg, #38bdf8, #818cf8, #fbbf24);
+    box-shadow: 0 6px 20px rgba(56, 189, 248, 0.35);
+    transition: transform 0.15s, opacity 0.15s;
+  }
+  .btn-play:hover {
+    text-decoration: none;
+    transform: translateY(-2px);
+    opacity: 0.96;
+  }
+  .btn-sub {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 14px 22px;
+    border-radius: 12px;
+    font-size: 14px;
+    font-weight: 800;
+    color: var(--text-main);
+    background: var(--bg-elev);
+    border: 1px solid var(--border);
+  }
+  .btn-sub:hover {
+    text-decoration: none;
+    border-color: var(--cyan);
+  }
+
+  /* セクション共通 */
+  section.block {
+    background: rgba(13, 19, 34, 0.9);
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    padding: 26px 22px;
+    margin-bottom: 24px;
+  }
+  h2.sec-title {
+    font-size: 20px;
+    font-weight: 900;
+    margin-bottom: 14px;
+    padding-bottom: 10px;
+    border-bottom: 1px solid var(--border);
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+  h3.sub-title {
+    font-size: 16px;
+    font-weight: 800;
+    color: var(--cyan);
+    margin: 20px 0 8px;
+  }
+  p.body-text {
+    font-size: 14.5px;
+    color: var(--text-sub);
+    margin-bottom: 12px;
+  }
+
+  /* カードグリッド */
+  .grid-2 {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 14px;
+    margin-top: 12px;
+  }
+  .card {
+    background: var(--bg-card);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 16px;
+  }
+  .card-title {
+    font-size: 15px;
+    font-weight: 900;
+    margin-bottom: 6px;
+    color: #fff;
+  }
+  .card p {
+    font-size: 13.5px;
+    color: var(--text-sub);
+    line-height: 1.65;
+  }
+
+  /* リスト・テーブル */
+  ul.guide-list {
+    padding-left: 20px;
+    margin-bottom: 14px;
+    color: var(--text-sub);
+    font-size: 14px;
+  }
+  ul.guide-list li {
+    margin-bottom: 6px;
+  }
+  .rank-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 10px;
+    font-size: 13.5px;
+  }
+  .rank-table th, .rank-table td {
+    padding: 10px 12px;
+    border-bottom: 1px solid var(--border);
+    text-align: left;
+  }
+  .rank-table th {
+    color: var(--text-muted);
+    font-size: 12px;
+    background: rgba(6, 9, 17, 0.55);
+  }
+  .rank-zeus { color: var(--zeus); font-weight: 900; }
+  .rank-oly { color: var(--gold); font-weight: 800; }
+  .rank-tit { color: var(--purple); font-weight: 800; }
+  .rank-her { color: #e2e8f0; font-weight: 800; }
+  .rank-mor { color: #cd7f32; font-weight: 800; }
+
+  /* FAQ */
+  .faq-item {
+    border-bottom: 1px solid var(--border);
+    padding: 12px 0;
+  }
+  .faq-item:last-child {
+    border-bottom: none;
+    padding-bottom: 0;
+  }
+  .faq-q {
+    font-weight: 800;
+    font-size: 14.5px;
+    color: #fff;
+    margin-bottom: 4px;
+  }
+  .faq-a {
+    font-size: 13.5px;
+    color: var(--text-sub);
+  }
+
+  /* プライバシーポリシー等の注意ボックス */
+  .policy-note {
+    background: rgba(6, 9, 17, 0.65);
+    border-left: 3px solid var(--gold);
+    padding: 12px 14px;
+    border-radius: 6px;
+    font-size: 13.5px;
+    color: var(--text-sub);
+    margin: 12px 0;
+  }
+
+  /* フッター */
+  .site-footer {
+    border-top: 1px solid var(--border);
+    padding: 24px 16px;
+    text-align: center;
+    font-size: 12.5px;
+    color: var(--text-muted);
+    background: rgba(4, 7, 14, 0.9);
+  }
+  .footer-links {
+    display: flex;
+    justify-content: center;
+    gap: 16px;
+    flex-wrap: wrap;
+    margin-bottom: 10px;
+  }
+</style>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="header-inner">
+    <a href="#" class="site-logo">⚡ Jawker-san Games</a>
+    <nav class="nav-links">
+      <a href="#games">公開ゲーム</a>
+      <a href="#guide">遊び方・攻略</a>
+      <a href="#faq">よくある質問</a>
+      <a href="#privacy">プライバシーポリシー</a>
+      <a href="#contact">運営者情報</a>
+    </nav>
+  </div>
+</header>
+
+<main class="container">
+  <!-- ヒーロー -->
+  <section class="hero">
+    <span class="hero-badge">無料ブラウザゲーム｜登録不要・スマホ対応</span>
+    <h1>⚡ MARKET OLYMPUS<br>期待値稼働 vs 握力ガチホ</h1>
+    <p>
+      初期資金100万円から1年間（240営業日）の株式トレードで資産形成に挑む本格シミュレーションゲーム。
+      移動平均線やRSIなどのテクニカル指標を見てコツコツ利益を積むか、信用取引とナンピンで一撃の億り人（最高ランク ZEUS）を目指すか、あなた自身の戦略が試されます。
+    </p>
+    <div class="cta-wrap">
+      <a href="https://jawker-san.github.io/kitaiti-game/" class="btn-play">▶ 今すぐ無料でプレイする</a>
+      <a href="#guide" class="btn-sub">📘 ルール・攻略ガイドを見る</a>
+    </div>
+  </section>
+
+  <!-- 公開中のゲーム -->
+  <section class="block" id="games">
+    <h2 class="sec-title">🎮 公開中のブラウザゲーム</h2>
+    <div class="grid-2">
+      <div class="card">
+        <div class="card-title">⚡ MARKET OLYMPUS（マーケット・オリンポス）</div>
+        <p style="margin-bottom:12px;">
+          1年間（240営業日）の相場を数分で体験できる株式トレードシミュレーション。
+          決算発表、金利政策、突発的な相場ショック、維持率20%割れによる追証、そして超低確率で上場するテンバガー候補・百倍株まで再現しています。
+        </p>
+        <a href="https://jawker-san.github.io/kitaiti-game/" style="font-weight:800;">→ MARKET OLYMPUS を開く</a>
+      </div>
+      <div class="card">
+        <div class="card-title">🛠️ 今後の開発予定</div>
+        <p>
+          当サイト（Jawker-san Games）では、金融・経済・確率や期待値をテーマにした、スマホのスキマ時間で手軽に遊べるWebゲームを個人開発で制作・公開しています。
+          今後のアップデートや新作タイトルも順次このトップページに追加していく予定です。
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 遊び方・攻略ガイド -->
+  <section class="block" id="guide">
+    <h2 class="sec-title">📘 MARKET OLYMPUS 遊び方・攻略ガイド</h2>
+    <p class="body-text">
+      『MARKET OLYMPUS』は、単なる運試しではなく「損小利大の期待値トレード」と「リスクを背負った集中投資（握力ガチホ）」のどちらが1年間で高いパフォーマンスを出せるかを検証・体験できるゲームです。
+      初めてプレイする方に向けて、基本ルールと勝率を高めるポイントをまとめました。
+    </p>
+
+    <h3 class="sub-title">1. 2つのエントリー戦略を使い分ける</h3>
+    <div class="grid-2">
+      <div class="card">
+        <div class="card-title">🛡️ 損切あり買い（期待値稼働モード）</div>
+        <p>
+          購入価格から -4% で自動的に損切りが発動するため、大暴落や悪決算に巻き込まれても致命傷を避けられます。
+          さらに含み益が +6% を超えると、高値から -4% の位置へ自動で利確ラインが引き上がる「トレーリングストップ」が機能します。
+          テクニカルサイン点灯中にエントリーすると「期待値エントリー」として記録され、リザルトで評価されます。
+        </p>
+      </div>
+      <div class="card">
+        <div class="card-title">💎 握力ガチホ買い（ナンピン・一撃モード）</div>
+        <p>
+          自動損切りは作動せず、下落局面でも耐えながら追加購入（ナンピン）で平均取得単価を下げることができます。
+          激しい振り落としを伴う急成長銘柄や、超激レア銘柄を引き当てた際に大きなリターンを狙える反面、下落トレンドに逆らい続けると資金を大きく減らす危険があります。
+        </p>
+      </div>
+    </div>
+
+    <h3 class="sub-title">2. チャートに表示されるテクニカル指標の見方</h3>
+    <ul class="guide-list">
+      <li><strong>5日移動平均線（シアン）と25日移動平均線（オレンジ）</strong>：短期線（5MA）が長期線（25MA）を下から上へ突き抜ける「ゴールデンクロス」は上昇トレンド転換の有力サインです。</li>
+      <li><strong>直近20日高値・安値（点線）</strong>：過去20営業日の高値を上抜ける「20日高値ブレイク」は、強い買い勢いが発生している合図となります。</li>
+      <li><strong>RSI(14) ゲージ</strong>：相場の過熱感を示す指標です。30以下は「売られすぎ（反発期待）」、75以上は「過熱感（反落警戒）」の目安として活用できます。</li>
+      <li><strong>出来高バー</strong>：ローソク足の下に表示される出来高が急増している場面は、トレンド発生やイベント通過の重要なサインです。</li>
+    </ul>
+
+    <h3 class="sub-title">3. 信用取引・手数料・追証（マージンコール）の注意点</h3>
+    <p class="body-text">
+      現物（1x）のほか、信用2倍・信用3倍のレバレッジ取引を選択できます。レバレッジをかけると利益の伸びが加速しますが、以下のコストとリスクが発生します。
+    </p>
+    <ul class="guide-list">
+      <li><strong>売買手数料と信用金利</strong>：新規購入・決済ごとに売買代金の 0.12% の手数料がかかります。また、信用2x・3xの保有中は借入額に対して日次 0.02% の金利コストが差し引かれるため、無駄な連打トレードや長期放置はパフォーマンスを低下させます。</li>
+      <li><strong>追証（維持率20%割れ）</strong>：信用取引で含み損が膨らみ維持率が20%を下回ると「追証」が発生します。現金余力から追加証拠金を入金して耐えるか、強制決済で撤退するかを選ぶ必要があります。</li>
+      <li><strong>年間イベント予定表の活用</strong>：画面右上の「📅 予定表」から、全銘柄の決算日（年4回）と全体金利発表日（年4回）を事前に確認できます。信用3倍のまま決算をまたぐと悪決算で即追証になるケースが多いため、イベント前のポジション管理が重要です。</li>
+    </ul>
+
+    <h3 class="sub-title">4. OLYMPUS ランクシステムと激レア銘柄</h3>
+    <p class="body-text">
+      1年間終了時の最終総資産に応じて、全100,000人の仮想ランキングと5段階のランクが判定されます。通常4銘柄での堅実なトレードに加え、ごくまれに出現する「テンバガー候補（出現率0.1%）」や「神話級・百倍株（出現率0.001%）」に巡り会えた場合は、最高ランク『⚡ ZEUS』を狙う絶好のチャンスです。
+    </p>
+    <table class="rank-table">
+      <thead>
+        <tr>
+          <th>ランク称号</th>
+          <th>順位帯（全100,000人）</th>
+          <th>到達ボーダー資産</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr><td class="rank-zeus">⚡ ZEUS（億り人）</td><td>#100 〜 #1</td><td>¥1億円〜</td></tr>
+        <tr><td class="rank-oly">OLYMPIAN（神域）</td><td>#1,000 〜 #101</td><td>¥4,000万円〜</td></tr>
+        <tr><td class="rank-tit">TITAN（巨神）</td><td>#5,000 〜 #1,001</td><td>¥1,000万円〜</td></tr>
+        <tr><td class="rank-her">HERO（英雄）</td><td>#25,000 〜 #5,001</td><td>¥200万円〜</td></tr>
+        <tr><td class="rank-mor">MORTAL（凡人）</td><td>#100,000 〜 #25,001</td><td>〜¥199万円</td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <!-- FAQ -->
+  <section class="block" id="faq">
+    <h2 class="sec-title">❓ よくある質問（FAQ）</h2>
+    <div class="faq-item">
+      <div class="faq-q">Q. 利用料金や会員登録は必要ですか？</div>
+      <div class="faq-a">A. いいえ、完全無料・登録不要ですぐに遊べます。スマートフォン・PCどちらのブラウザからでも動作します。</div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-q">Q. 自己ベスト記録はどこに保存されますか？</div>
+      <div class="faq-a">A. お使いのブラウザ内（localStorage）にのみ保存されます。SNSアプリ内の簡易ブラウザで開くと記録が保持されない場合があるため、SafariやChromeなどの標準ブラウザでのプレイをおすすめします。</div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-q">Q. 実在の企業や実際の株価データを使用していますか？</div>
+      <div class="faq-a">A. いいえ、登場する銘柄名・値動き・ニュースイベントはすべてプログラムによる架空のシミュレーションです。</div>
+    </div>
+  </section>
+
+  <!-- 免責事項 -->
+  <section class="block" id="disclaimer">
+    <h2 class="sec-title">⚠️ 免責事項</h2>
+    <div class="policy-note">
+      当サイトおよび公開中のゲーム『MARKET OLYMPUS』は、エンターテインメントおよび学習・シミュレーションを目的として制作されたものであり、特定の金融商品の売買や投資行動を推奨・勧誘するものではありません。
+    </div>
+    <p class="body-text">
+      当サイトのコンテンツやゲーム内の数値・演出・解説内容に基づいて実際の投資や取引を行った結果生じたいかなる損害・損失についても、当サイト運営者は一切の責任を負いかねます。実際の投資判断は、ご自身の責任において行ってください。
+    </p>
+    <p class="body-text">
+      また、当サイトからリンクやバナーなどによって他のサイトへ移動された場合、移動先サイトで提供される情報、サービス等について一切の責任を負いません。
+    </p>
+  </section>
+
+  <!-- プライバシーポリシー -->
+  <section class="block" id="privacy">
+    <h2 class="sec-title">🔒 プライバシーポリシー</h2>
+
+    <h3 class="sub-title">広告の配信について</h3>
+    <p class="body-text">
+      当サイトでは、第三者配信の広告サービス（Google AdSense 等）を利用する場合があります。
+      広告配信事業者は、ユーザーの興味に応じた商品やサービスの広告を表示するため、当サイトや他サイトへのアクセスに関する情報（Cookie）を使用することがあります（氏名、住所、メールアドレス、電話番号などの個人情報は含まれません）。
+    </p>
+    <p class="body-text">
+      Googleアドセンスに関して、このプロセスの詳細や、情報が広告配信事業者に使用されないようにする方法（パーソナライズ広告の無効化）については、
+      <a href="https://policies.google.com/technologies/ads?hl=ja" target="_blank" rel="noopener noreferrer">Googleの広告に関するポリシーと規約</a>
+      をご参照ください。
+    </p>
+
+    <h3 class="sub-title">アクセスデータおよびローカル保存について</h3>
+    <p class="body-text">
+      当サイトで公開しているブラウザゲームでは、プレイの自己ベスト記録等を保持する目的でお使いの端末のブラウザ機能（localStorage）を利用していますが、これらのデータが外部サーバーへ送信・収集されることはありません。
+    </p>
+
+    <h3 class="sub-title">プライバシーポリシーの変更について</h3>
+    <p class="body-text">
+      当サイトは、個人情報に関して適用される日本の法令を遵守するとともに、本ポリシーの内容を適宜見直しその改善に努めます。修正された最新のプライバシーポリシーは常に本ページにて開示されます。
+    </p>
+  </section>
+
+  <!-- 運営者情報・お問い合わせ -->
+  <section class="block" id="contact">
+    <h2 class="sec-title">👤 運営者情報・お問い合わせ</h2>
+    <p class="body-text">
+      <strong>運営者：</strong> Jawker-san（個人開発）<br>
+      <strong>公開URL：</strong> https://jawker-san.github.io/<br>
+      <strong>GitHub：</strong> <a href="https://github.com/Jawker-san" target="_blank" rel="noopener noreferrer">https://github.com/Jawker-san</a>
+    </p>
+    <p class="body-text">
+      ゲームの不具合報告、ご意見・ご要望、および当サイトに関するお問い合わせは、GitHubリポジトリの Issues 機能よりご連絡ください。
+    </p>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="footer-links">
+    <a href="#games">公開ゲーム</a>
+    <a href="#guide">遊び方・攻略</a>
+    <a href="#disclaimer">免責事項</a>
+    <a href="#privacy">プライバシーポリシー</a>
+    <a href="#contact">運営者情報</a>
+  </div>
+  <p>&copy; 2026 Jawker-san Games. All rights reserved.</p>
+</footer>
+
+</body>
+</html>
